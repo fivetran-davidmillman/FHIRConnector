@@ -1,0 +1,7 @@
+myenv/
+__pycache__/
+.DS_Store
+.claude/
+files/warehouse.db
+files/state.json
+*.pyc

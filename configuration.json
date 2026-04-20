@@ -1,0 +1,7 @@
+{
+  "base_url": "https://hapi.fhir.org/baseR4",
+  "username": "",
+  "password": "",
+  "page_size": "100",
+  "request_delay_seconds": "0.1"
+}
